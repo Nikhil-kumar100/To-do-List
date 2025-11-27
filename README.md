@@ -29,10 +29,10 @@ This project helps users manage daily tasks efficiently with an intuitive interf
 - JavaScript (ES6)
 
 # 🤝 Contributing
-Contributions, issues, and feature requests are welcome!
-Feel free to fork this repo and submit a pull request.
+- Contributions, issues, and feature requests are welcome!
+- Feel free to fork this repo and submit a pull request.
 
 # Autor
-Nikhil kumar
-GitHub : Nikhil-kumar100
-LinkedIn : Nikhil Kumar
+- Nikhil kumar
+- GitHub : Nikhil-kumar100
+- LinkedIn : Nikhil Kumar
